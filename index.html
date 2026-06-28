@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Campo Minado</title>
+    <style>
+        body {
+            background-color: #0b0c10;
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        #hud {
+            color: white;
+            font-size: 20px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        canvas {
+            border: 3px solid #1f2833;
+            border-radius: 4px;
+            background-color: #1f2833;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+            cursor: pointer;
+        }
+        p { color: #66fcf1; font-size: 14px; margin-top: 15px; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div id="hud">Minas: 10 | Status: Jogando</div>
+    <canvas id="gameCanvas" width="400" height="400"></canvas>
+    <p>Clique esquerdo: Revelar quadrado | Pressione 'R' para resetar</p>
+
+    <script src="script.js"></script>
+</body>
+</html>
